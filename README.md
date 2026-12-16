@@ -16,23 +16,48 @@ I enjoy learning new technologies and implementing real-time projects using AWS,
 - 🔄 Automating Java application deployments.
 - 🎯 Continuously developing my Cloud & DevOps skills.
 
-## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Cloud | AWS (EC2, VPC, S3, IAM, ALB, ASG, RDS, EFS) |
-| CI/CD | Jenkins, GitHub Actions |
-| Containers | Docker, Kubernetes |
-| IaC | Terraform |
-| Build Tools | Maven |
-| Code Management | Git, GitHub |
-| Code Quality | SonarQube |
-| Artifact Management | Nexus |
-| Operating Systems | Linux, Ubuntu |
-| Programming | Java, Python, Bash, SQL |
-| Web Server | Apache Tomcat |
 
-## 💻 Featured Projects
+## 💻 Featured Projects## 🛠️ Tech Stack & Tools
+
+### Cloud Platforms
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+
+### DevOps & Automation
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
+</p>
+
+### Programming & Version Control
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+
+### Operating Systems & Monitoring
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+</p>
 
 ### 1. Java Application CI/CD Pipeline
 - GitHub Actions for CI/CD automation.
