@@ -1,16 +1,86 @@
-## Hi there 👋
+# 👋 Hi, I'm Surendra
 
-<!--
-**Madhurusurendra/madhurusurendra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ☁️ Cloud & DevOps Engineer | AWS | Docker | Kubernetes | Terraform | CI/CD
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about Cloud Computing, DevOps Engineering, Automation, and building scalable infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies and implementing real-time projects using AWS, Docker, Kubernetes, Jenkins, and GitHub Actions.
+
+## 🚀 About Me
+
+- ☁️ Exploring AWS Cloud Infrastructure.
+- ⚙️ Building CI/CD pipelines and automation workflows.
+- 🐳 Hands-on practice with Docker and Kubernetes.
+- 🏗️ Learning Infrastructure as Code using Terraform.
+- 🐧 Working with Linux and Shell Scripting.
+- 🔄 Automating Java application deployments.
+- 🎯 Continuously developing my Cloud & DevOps skills.
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Cloud | AWS (EC2, VPC, S3, IAM, ALB, ASG, RDS, EFS) |
+| CI/CD | Jenkins, GitHub Actions |
+| Containers | Docker, Kubernetes |
+| IaC | Terraform |
+| Build Tools | Maven |
+| Code Management | Git, GitHub |
+| Code Quality | SonarQube |
+| Artifact Management | Nexus |
+| Operating Systems | Linux, Ubuntu |
+| Programming | Java, Python, Bash, SQL |
+| Web Server | Apache Tomcat |
+
+## 💻 Featured Projects
+
+### 1. Java Application CI/CD Pipeline
+- GitHub Actions for CI/CD automation.
+- Maven for Java application builds.
+- WAR file deployment to Apache Tomcat.
+- AWS EC2 as application servers.
+- Four environments: DEV, TEST, PRE-PROD and PROD.
+
+### 2. AWS Three-Tier Architecture
+- Designed AWS VPC with public and private subnets.
+- Configured EC2 instances and Application Load Balancer.
+- Implemented Auto Scaling.
+- Integrated Amazon RDS.
+
+### 3. Jenkins CI/CD Pipeline
+- Automated Java application builds.
+- Integrated Maven, SonarQube and Nexus.
+- Deployed WAR files to Apache Tomcat.
+
+### 4. Docker & Kubernetes
+- Created and managed Docker containers.
+- Built and pushed Docker images.
+- Practised Kubernetes cluster installation using kubeadm.
+- Worked with Pods, Deployments and ReplicaSets.
+
+## 📚 Currently Learning
+
+- Advanced AWS Services
+- Kubernetes
+- Terraform
+- DevOps Automation
+- Python & Shell Scripting
+- Cloud Monitoring
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=madhurusurendra&show_icons=true&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=madhurusurendra&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madhurusurendra&layout=compact&theme=tokyonight)
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/maddhuru-surendra-8686a7300/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/madhurusurendra)
+
+---
+
+⭐ **Learning by doing | Building by automating | Growing every day!**
